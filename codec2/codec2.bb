@@ -1,4 +1,4 @@
-inherit cmake
+inherit cmake pkgconfig
 TOOLCHAIN = "aospllvm"
 
 SUMMARY = "Codec2 multimedia framework"
@@ -18,7 +18,7 @@ SRCREV = "${AUTOREV}"
 FILESPATH =+ "${WORKSPACE}:"
 SRC_URI = "file://vendor/qcom/opensource/le-codec2-port/codec2/"
 
-S = "${WORKDIR}/vendor/qcom/opensource/le-codec2-port/codec2"
+S = "${UNPACKDIR}/vendor/qcom/opensource/le-codec2-port/codec2"
 
 PV = "2.5"
 
